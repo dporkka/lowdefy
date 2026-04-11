@@ -40,8 +40,8 @@
     "prepublishOnly": "pnpm build"
   },
   "dependencies": {
-    "next": "13.5.4",
-    "next-auth": "4.24.5"
+    "next": "15.5.15",
+    "next-auth": "4.24.12"
   },
   "devDependencies": {
     "@swc/cli": "0.1.63",
