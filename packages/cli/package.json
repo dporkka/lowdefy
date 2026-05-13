@@ -41,14 +41,14 @@
   "dependencies": {
     "@lowdefy/helpers": "4.5.2",
     "@lowdefy/node-utils": "4.5.2",
-    "axios": "1.8.2",
+    "axios": "1.15.2",
     "commander": "11.1.0",
     "decompress": "4.2.1",
     "decompress-targz": "4.1.1",
     "dotenv": "16.3.1",
     "ora": "7.0.1",
     "semver": "7.5.4",
-    "uuid": "9.0.1",
+    "uuid": "14.0.0",
     "yaml": "2.3.4"
   },
   "devDependencies": {
